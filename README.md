@@ -55,12 +55,12 @@ source venv/bin/activate  # No Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 5. Executando o Agente
+### 5. Executando o Agente (Web UI)
 
-Inicie o servidor do portal de chat:
+Inicie o servidor ADK para a interface web:
 
 ```bash
-python -m app.chat
+adk web agents
 ```
 
 O portal estará disponível em `http://localhost:8000`.
@@ -79,5 +79,5 @@ O agente segue um fluxo de trabalho rigoroso definido nos protocolos de comérci
 
 ## 📚 Links Úteis
 
-- **UCP (Universal Commerce Protocol):** [Saiba mais aqui](https://governance.paguem.com/protocol/ucp/1.0.0/)
-- **AP2 (Authentication & Payment 2.0):** [Saiba mais aqui](https://governance.paguem.com/protocol/ap2/1.0.0/)
+- **UCP (Universal Commerce Protocol):** [Saiba mais aqui](https://developers.google.com/merchant/ucp)
+- **AP2 (Authentication & Payment 2.0):** [Saiba mais aqui](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol)
