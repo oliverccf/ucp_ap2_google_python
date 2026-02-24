@@ -1,0 +1,7 @@
+LINKEDIN_POST.md
+__pycache__/
+*.pyc
+venv/
+.env
+adk_web.log
+data/vector_db/
