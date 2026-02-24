@@ -1,0 +1,18 @@
+2026-02-23 19:51:44,677 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-02-23 19:51:44,677 - INFO - local_storage.py:84 - Using per-agent session storage rooted at /Users/oliver/develop/PagueBem/exercicios/ucp_ap2_google_python/agents
+2026-02-23 19:51:44,677 - INFO - local_storage.py:110 - Using file artifact service at /Users/oliver/develop/PagueBem/exercicios/ucp_ap2_google_python/agents/.adk/artifacts
+/Users/oliver/develop/PagueBem/exercicios/ucp_ap2_google_python/venv/lib/python3.14/site-packages/google/adk/cli/fast_api.py:192: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+/Users/oliver/develop/PagueBem/exercicios/ucp_ap2_google_python/venv/lib/python3.14/site-packages/google/adk/auth/credential_service/in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [61537]
+INFO:     Waiting for application startup.
+
++-----------------------------------------------------------------------------+
+| ADK Web Server started                                                      |
+|                                                                             |
+| For local testing, access at http://127.0.0.1:8081.                         |
++-----------------------------------------------------------------------------+
+
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8081 (Press CTRL+C to quit)
